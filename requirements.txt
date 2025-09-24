@@ -1,0 +1,8 @@
+flask
+flask-cors
+pandas
+openai
+streamlit
+requests
+plotly
+faiss-cpu
